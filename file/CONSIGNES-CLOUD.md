@@ -29,6 +29,9 @@ The English videos never go to the French account, and the French videos never g
    is the last part of `assets[].source`. A video is **used** on this channel if it has a post that is
    scheduled, sending or sent. A video with **2 or more error posts** on this channel is **skipped** (report it).
    A video with only 1 error post is free again (it will be retried once).
+   **TikTok:** Buffer often replaces the video link of sent TikTok posts by its own, so the file name can't be read.
+   For TikTok, a video is used if it is used on TikTok (readable name) **or used on Instagram EN**: TikTok
+   follows the Instagram EN order, so never go back to an older video on TikTok.
 2. **How many to add.** Missing = 10 − (number of scheduled posts on the channel). If 0, go to the next channel.
 3. **Slots.** Slots are 09:00, 12:00, 15:00, 18:00, 21:00 Paris time. Start at the first slot strictly after
    the channel's latest scheduled post (or after now + 30 minutes if it has none), then take the following slots.
@@ -44,7 +47,11 @@ The English videos never go to the French account, and the French videos never g
    - No em dashes, no curly quotes, no "free" / "gratuit", never mention the website or a fund to buy,
      no personalised investment advice, no hype words.
    - Use the same caption for Instagram and TikTok of the same English video.
-6. **Schedule.** `create_post` with `channelId`, `schedulingType: "automatic"`, `mode: "customScheduled"`,
+6. **Check the link first.** Before scheduling a video, run
+   `curl -sIL -o /dev/null -w "%{http_code}" "<url>"`: it must print `200`. If not, skip this video
+   (take the next one for this slot) and list it in the report. If `create_post` answers
+   "Video could not be read from its URL", do the same: skip it, use the next video for the same slot.
+7. **Schedule.** `create_post` with `channelId`, `schedulingType: "automatic"`, `mode: "customScheduled"`,
    `dueAt` (ISO with the Paris offset, e.g. `2026-11-22T09:00:00+01:00`), `text`, `assets: [{video: {url}}]` and:
    - instagram and instagram_fr: `metadata: {instagram: {type: "reel", shouldShareToFeed: true, isAiGenerated: true}}`
    - tiktok: `metadata: {tiktok: {isAiGenerated: true}}`
@@ -54,6 +61,9 @@ The English videos never go to the French account, and the French videos never g
 - Never more than 10 scheduled posts per channel. Never the same video twice on the same channel.
 - Never edit or delete an existing post in Buffer. Never touch Metricool.
 - Never type a password. If a channel is disconnected, stop for that channel and report it.
+- If the Buffer connector itself is unavailable (sign-in refused), stop, send a push notification asking the owner
+  to reconnect Buffer in the claude.ai connector settings, and say so. A second run at 13:00 will catch up.
+- `list_posts` results are big: save them to a file and read them with python (`jq` or `json`), page by page.
 - If a queue has no video left for a channel, that's normal: say so in the report (the owner must make more videos).
 
 ## Report (end of run)
