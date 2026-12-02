@@ -1,0 +1,4 @@
+{
+ "_aide": "Comptes du compte Buffer n°2 que la routine doit remplir. Vide = rien à faire. Un compte par entrée : channelId (donné par 'python3 file/buffer2.py etat'), nom, langue (en = file/en.json, fr = file/fr.json), metadata (null, ou ce que le réseau exige, ex. YouTube).",
+ "comptes": []
+}

@@ -69,3 +69,21 @@ The English videos never go to the French account, and the French videos never g
 ## Report (end of run)
 Short, in French: for each channel, what was added (date, time, video), how many videos are left in its queue
 (not used yet) and until which date the scheduled posts go; then any problem.
+
+## Buffer account n°2 (added on 02/12/2026, via its API, not the connector)
+A second Buffer account adds up to 3 more channels. It is driven with `file/buffer2.py` (Python standard library),
+which reads the API key from the environment variable `BUFFER_API_KEY_2` (the owner pasted it in the cloud
+environment settings; never print it, never write it anywhere).
+1. Read `file/comptes2.json`. If `comptes` is empty, skip this whole section (say "compte n°2 : pas encore branché").
+2. Run `python3 file/buffer2.py etat`. Exit code 3 = no key yet: skip and say so. Any other error: report it as is
+   and skip this section (the 3 channels of account n°1 are not affected).
+3. For each entry of `comptes` (channelId, nom, langue, metadata): same pace, same rules and same 10-post maximum
+   as above, with the queue `file/en.json` (langue en) or `file/fr.json` (langue fr):
+   - used videos: `python3 file/buffer2.py utilisees <channelId>` (scheduled, sending, sent, error lists with file names);
+     the scheduled count is the length of `scheduled`;
+   - captions: same rules (English for en, French with "tu" for fr); for YouTube the first line is also the title;
+   - link check with curl (must be 200), then write the caption to a temporary file and run
+     `python3 file/buffer2.py poster <channelId> <dueAt with Paris offset> <url> <caption file> '<metadata JSON>'`
+     (omit the last argument when metadata is null). An error message from Buffer: report it, try the next video once,
+     then stop for that channel.
+4. Report these channels in the same French report, under "Compte Buffer n°2".
