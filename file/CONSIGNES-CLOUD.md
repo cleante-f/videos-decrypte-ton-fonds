@@ -77,8 +77,18 @@ environment settings; never print it, never write it anywhere).
 1. Read `file/comptes2.json`. If `comptes` is empty, skip this whole section (say "compte n°2 : pas encore branché").
 2. Run `python3 file/buffer2.py etat`. Exit code 3 = no key yet: skip and say so. Any other error: report it as is
    and skip this section (the 3 channels of account n°1 are not affected).
-3. For each entry of `comptes` (channelId, nom, langue, metadata): same pace, same rules and same 10-post maximum
-   as above, with the queue `file/en.json` (langue en) or `file/fr.json` (langue fr):
+3. For each entry of `comptes` (channelId, nom, langue, metadata): same rules and same 10-post maximum as above,
+   with the queue `file/en.json` (langue en) or `file/fr.json` (langue fr), in queue order from the start (oldest first),
+   skipping the videos already used on this channel. **Pace (owner's decision of 03/12/2026): catch-up mode.**
+   - P = number of queue entries already used on this channel (scheduled, sending or sent).
+     R = number of queue entries already used on its reference channel of account n°1, computed in step 1 above:
+     Instagram EN (`6af1b3d962b70b94b0ce96c5`) for langue en, Instagram FR (`6af3160662b70b94b0e1fab5`) for langue fr.
+   - While P < R (late): **10 posts a day** at 08:00, 09:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00, 21:30
+     (Paris time). Never schedule more than R − P extra posts in this mode, then switch.
+   - When P ≥ R (caught up): back to the normal **5 posts a day** at 09:00, 12:00, 15:00, 18:00, 21:00, and write
+     "rattrapage terminé" for this channel in the report.
+   - Slots: the first free slot of the current mode strictly after the channel's latest scheduled post
+     (or after now + 30 minutes if it has none).
    - used videos: `python3 file/buffer2.py utilisees <channelId>` (scheduled, sending, sent, error lists with file names);
      the scheduled count is the length of `scheduled`;
    - captions: same rules (English for en, French with "tu" for fr); for YouTube the first line is also the title;
@@ -86,6 +96,6 @@ environment settings; never print it, never write it anywhere).
      `python3 file/buffer2.py poster <channelId> <dueAt with Paris offset> <url> <caption file> '<metadata JSON>'`
      (omit the last argument when metadata is null). For YouTube, replace TITRE by the first line of the caption
      (100 characters max, no hashtags). The English YouTube channel does not have bitcoin-pizza-en.mp4 in en.json:
-     it was posted there by hand on 03/12, that's normal. An error message from Buffer: report it, try the next video once,
+     it was posted there as a test on 03/12, that's normal (krach-vague-geante.mp4 was also the test on the 2 French channels). An error message from Buffer: report it, try the next video once,
      then stop for that channel.
-4. Report these channels in the same French report, under "Compte Buffer n°2".
+4. Report these channels in the same French report, under "Compte Buffer n°2": for each, mode (rattrapage or normal), P and R, what was added.
