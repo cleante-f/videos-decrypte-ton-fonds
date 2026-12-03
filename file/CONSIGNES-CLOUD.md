@@ -84,6 +84,8 @@ environment settings; never print it, never write it anywhere).
    - captions: same rules (English for en, French with "tu" for fr); for YouTube the first line is also the title;
    - link check with curl (must be 200), then write the caption to a temporary file and run
      `python3 file/buffer2.py poster <channelId> <dueAt with Paris offset> <url> <caption file> '<metadata JSON>'`
-     (omit the last argument when metadata is null). An error message from Buffer: report it, try the next video once,
+     (omit the last argument when metadata is null). For YouTube, replace TITRE by the first line of the caption
+     (100 characters max, no hashtags). The English YouTube channel does not have bitcoin-pizza-en.mp4 in en.json:
+     it was posted there by hand on 03/12, that's normal. An error message from Buffer: report it, try the next video once,
      then stop for that channel.
 4. Report these channels in the same French report, under "Compte Buffer n°2".

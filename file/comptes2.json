@@ -1,4 +1,11 @@
 {
- "_aide": "Comptes du compte Buffer n°2 que la routine doit remplir. Vide = rien à faire. Un compte par entrée : channelId (donné par 'python3 file/buffer2.py etat'), nom, langue (en = file/en.json, fr = file/fr.json), metadata (null, ou ce que le réseau exige, ex. YouTube).",
- "comptes": []
+ "_aide": "Comptes du compte Buffer n°2 que la routine remplit (testés le 03/12/2026). langue en = file/en.json, fr = file/fr.json. Pour YouTube, remplacer TITRE par la première ligne de la légende (100 caractères max). Valeurs entre <> = énumérations GraphQL.",
+ "comptes": [
+  {"channelId": "6b108e348541f09ecb23c3ae", "nom": "YouTube EN (Decrypte Ton Fonds EN)", "langue": "en",
+   "metadata": {"youtube": {"title": "TITRE", "privacy": "<public>", "categoryId": "27", "isAiGenerated": true}}},
+  {"channelId": "6b108d908541f09ecb23bd04", "nom": "YouTube FR (Decrypte ton fonds)", "langue": "fr",
+   "metadata": {"youtube": {"title": "TITRE", "privacy": "<public>", "categoryId": "27", "isAiGenerated": true}}},
+  {"channelId": "6b1092228541f09ecb23e575", "nom": "TikTok FR (decrypte_ton_fonds_fr)", "langue": "fr",
+   "metadata": null}
+ ]
 }
