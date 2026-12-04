@@ -87,6 +87,9 @@ environment settings; never print it, never write it anywhere).
      (Paris time). Never schedule more than R − P extra posts in this mode, then switch.
    - When P ≥ R (caught up): back to the normal **5 posts a day** at 09:00, 12:00, 15:00, 18:00, 21:00, and write
      "rattrapage terminé" for this channel in the report.
+   - **Exception, owner's decision of 04/12/2026: the 2 YouTube channels** (`6b108e348541f09ecb23c3ae` YouTube EN and
+     `6b108d908541f09ecb23bd04` YouTube FR) are NOT in catch-up mode: always **2 posts a day, at 12:00 and 18:00**
+     (Paris time), still in queue order and still 10 scheduled posts at most. Only TikTok FR uses the catch-up mode above.
    - Slots: the first free slot of the current mode strictly after the channel's latest scheduled post
      (or after now + 30 minutes if it has none).
    - used videos: `python3 file/buffer2.py utilisees <channelId>` (scheduled, sending, sent, error lists with file names);
