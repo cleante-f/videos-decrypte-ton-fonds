@@ -56,6 +56,11 @@ The English videos never go to the French account, and the French videos never g
    - instagram and instagram_fr: `metadata: {instagram: {type: "reel", shouldShareToFeed: true, isAiGenerated: true}}`
    - tiktok: `metadata: {tiktok: {isAiGenerated: true}}`
    If one post fails, report the error and continue with the next slot and video.
+   **Video upload (Buffer change seen on 11/12/2026):** if the connector's `create_post` asks for an asset id instead of
+   a video URL, first call `upload_asset` with the organisation id and the video `url`, then pass the asset id it returns
+   to `create_post` exactly as its schema asks. If `upload_asset` says the connector needs more permissions, stop for
+   account n°1, send a push notification asking the owner to disconnect and reconnect the Buffer connector in the
+   claude.ai connector settings (accepting every permission), and say so in the report.
 
 ## Rules
 - Never more than 10 scheduled posts per channel. Never the same video twice on the same channel.
@@ -90,6 +95,11 @@ environment settings; never print it, never write it anywhere).
    - **Exception, owner's decision of 04/12/2026: the 2 YouTube channels** (`6b108e348541f09ecb23c3ae` YouTube EN and
      `6b108d908541f09ecb23bd04` YouTube FR) are NOT in catch-up mode: always **2 posts a day, at 12:00 and 18:00**
      (Paris time), still in queue order and still 10 scheduled posts at most. Only TikTok FR uses the catch-up mode above.
+   - **TikTok FR (`6b1092228541f09ecb23e575`), counting:** Buffer replaces the link of sent TikTok posts, so their file
+     names can't be read (`illisibles` or names like `<id>_video.mp4`). This channel has only ever received the French
+     queue IN ORDER from entry 0 (test on 03/12, then catch-up). So: P = number of its posts that are sent or sending
+     + number of scheduled posts, and the next video is `fr.json[P]`, then `fr.json[P+1]`… Never re-post an entry with
+     an index below P. If a readable scheduled post has an index below P (duplicate), do not touch it but report it.
    - Slots: the first free slot of the current mode strictly after the channel's latest scheduled post
      (or after now + 30 minutes if it has none).
    - used videos: `python3 file/buffer2.py utilisees <channelId>` (scheduled, sending, sent, error lists with file names);
