@@ -3604,5 +3604,21 @@
    "Quand tu vois 9,99, arrondis dans ta tête."
   ],
   "config": null
+ },
+ {
+  "fichier": "free-shipping-trap.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/free-shipping-trap.mp4",
+  "texte": null,
+  "script": [
+   "Et si la livraison offerte te coûtait plus cher ?",
+   "Ton panier est à 41 euros, et la livraison offerte commence à 50.",
+   "La livraison coûte 6 euros. Alors tu ajoutes un article à 12 euros.",
+   "Bravo : tu as dépensé 12 euros pour en éviter 6.",
+   "Les magasins le savent, et placent le seuil juste au-dessus du panier moyen.",
+   "Un site l'offrait partout, sauf en France, où elle coûtait environ 20 centimes.",
+   "Résultat : les ventes ont grimpé partout, sauf en France.",
+   "Demande-toi : je l'achèterais, si la livraison était déjà offerte ?"
+  ],
+  "config": null
  }
 ]
