@@ -4247,5 +4247,21 @@
    "Un vol complet ? Partir plus tard peut rapporter gros."
   ],
   "config": null
+ },
+ {
+  "fichier": "surge-pricing.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/surge-pricing.mp4",
+  "texte": null,
+  "script": [
+   "Et si le prix de ton trajet changeait toutes les cinq minutes ?",
+   "C'est la tarification dynamique, celle des applis comme Uber.",
+   "Beaucoup de clients et peu de chauffeurs ? Le prix grimpe.",
+   "Au réveillon, certains ont payé plusieurs fois le tarif normal.",
+   "Injuste ? Après des critiques, Uber a accepté des plafonds pendant les urgences.",
+   "Mais un prix plus haut attire aussi plus de chauffeurs.",
+   "Les avions et les hôtels font ça depuis des dizaines d'années.",
+   "La même chose coûte souvent moins cher à une autre heure."
+  ],
+  "config": null
  }
 ]
