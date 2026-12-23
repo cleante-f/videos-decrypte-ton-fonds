@@ -3522,5 +3522,21 @@
    "La prochaine fois, demande-toi pour qui tu l'achètes."
   ],
   "config": null
+ },
+ {
+  "fichier": "giffen-goods.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/giffen-goods.mp4",
+  "texte": null,
+  "script": [
+   "Et si un prix qui monte obligeait les plus pauvres à en acheter plus ?",
+   "Ça semble impossible, et pourtant, suis bien.",
+   "Une famille très pauvre mange beaucoup de riz, et un peu de viande.",
+   "Un jour, le prix du riz augmente.",
+   "La viande devient alors trop chère pour elle.",
+   "Pour ne pas avoir faim, elle la remplace par encore plus de riz.",
+   "En 2008, une étude en Chine observe la même logique : riz moins cher, moins de riz mangé.",
+   "Quand on n'a presque rien, les prix marchent à l'envers."
+  ],
+  "config": null
  }
 ]
