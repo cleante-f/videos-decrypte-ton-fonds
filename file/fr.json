@@ -3620,5 +3620,21 @@
    "Demande-toi : je l'achèterais, si la livraison était déjà offerte ?"
   ],
   "config": null
+ },
+ {
+  "fichier": "free-trial-trap.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/free-trial-trap.mp4",
+  "texte": null,
+  "script": [
+   "Et si un mois d'essai était conçu pour que tu l'oublies ?",
+   "On te demande juste ta carte. Pour vérifier, bien sûr.",
+   "Trente jours passent, et tu n'y penses plus du tout.",
+   "Et là, sans un bruit, l'abonnement devient payant.",
+   "S'inscrire prend un clic. Se désabonner, c'est un labyrinthe.",
+   "Dans une étude américaine, les gens pensaient payer 86 dollars d'abonnements par mois.",
+   "En vrai, c'était 219. Deux fois et demie plus.",
+   "Mets une alarme la veille de la fin."
+  ],
+  "config": null
  }
 ]
