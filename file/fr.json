@@ -4000,5 +4000,21 @@
    "La plus chère du monde est un monument à la patience."
   ],
   "config": null
+ },
+ {
+  "fichier": "price-to-earnings-ratio.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/price-to-earnings-ratio.mp4",
+  "texte": null,
+  "script": [
+   "Et si un seul chiffre te disait si une action semble chère ?",
+   "C'est le PER : le prix de l'action, divisé par son bénéfice.",
+   "Une action coûte 100 euros, et rapporte 5 euros de bénéfice par an ?",
+   "Son PER est de 20 : tu paies 20 euros pour chaque euro de bénéfice.",
+   "Une entreprise qui grandit vite a souvent un PER élevé.",
+   "Pendant la bulle internet, certaines dépassaient 100, ou ne gagnaient rien du tout.",
+   "Un PER bas, c'est une bonne affaire, ou une entreprise en danger.",
+   "Compare-la toujours avec ses concurrentes."
+  ],
+  "config": null
  }
 ]
