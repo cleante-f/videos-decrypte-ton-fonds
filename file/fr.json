@@ -3571,5 +3571,22 @@
    "Quand un autre paie tes erreurs, tu en fais plus."
   ],
   "config": null
+ },
+ {
+  "fichier": "market-for-lemons.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/market-for-lemons.mp4",
+  "texte": null,
+  "script": [
+   "Et si les mauvais produits chassaient les bons du marché ?",
+   "Pense aux voitures d'occasion : certaines sont parfaites, d'autres ont un vice caché.",
+   "Le vendeur le sait. L'acheteur, lui, ne voit rien.",
+   "Alors, par prudence, il propose un prix moyen.",
+   "Mais à ce prix, les bonnes voitures ne se vendent plus.",
+   "Il ne reste que les mauvaises, et les prix baissent encore.",
+   "L'article d'Akerlof a été refusé plusieurs fois, avant de l'aider à gagner le Nobel.",
+   "Garanties, contrôles, avis clients : tout ça sert à recréer la confiance.",
+   "Quand l'autre en sait plus que toi, la confiance vaut de l'or."
+  ],
+  "config": null
  }
 ]
