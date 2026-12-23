@@ -3471,5 +3471,22 @@
    "Avant de récompenser un chiffre, demande-toi comment on va tricher."
   ],
   "config": null
+ },
+ {
+  "fichier": "goodharts-law.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/goodharts-law.mp4",
+  "texte": null,
+  "script": [
+   "Et si mesurer quelque chose suffisait à le gâcher ?",
+   "C'est la loi de Goodhart : un chiffre qui devient un objectif ne vaut plus rien.",
+   "Une vieille blague le montre bien, dans une usine soviétique.",
+   "On demande beaucoup de clous ? Elle en fait des millions, minuscules.",
+   "On demande des tonnes de clous ? Elle en fait trois, géants.",
+   "Dans les deux cas, personne ne peut s'en servir.",
+   "En vrai, c'est pareil : des objectifs de vente trop durs poussent à tricher.",
+   "Le chiffre monte, et tout le reste s'écroule.",
+   "Un chiffre est un indice, jamais le but."
+  ],
+  "config": null
  }
 ]
