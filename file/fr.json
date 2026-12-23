@@ -4065,5 +4065,22 @@
    "Être rare ne suffit pas. Il faut que quelqu'un en veuille."
   ],
   "config": null
+ },
+ {
+  "fichier": "the-dao-hack.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/the-dao-hack.mp4",
+  "texte": null,
+  "script": [
+   "Et si un programme remplaçait les patrons, et se faisait pirater ?",
+   "En 2016, The DAO est un fonds sans chef : les membres votent, et le code obéit.",
+   "Il récolte 150 millions de dollars en cryptomonnaie.",
+   "Mais son code cache une énorme faille.",
+   "Un pirate retire l'argent encore et encore, avant que le solde se mette à jour.",
+   "Près d'un tiers du fonds s'envole : environ 50 millions.",
+   "Sa défense : le code l'autorisait !",
+   "La communauté vote pour réécrire l'histoire, et récupérer l'argent. Certains refusent.",
+   "Le code fait la loi, jusqu'au premier bug."
+  ],
+  "config": null
  }
 ]
