@@ -3951,5 +3951,21 @@
    "C'est un détecteur de fumée, pas une boule de cristal."
   ],
   "config": null
+ },
+ {
+  "fichier": "vix-fear-index.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/vix-fear-index.mp4",
+  "texte": null,
+  "script": [
+   "Et si la Bourse avait un thermomètre de la peur ?",
+   "Il existe : c'est le VIX, lancé à Chicago en 1993.",
+   "Il mesure à quel point les investisseurs s'attendent à des secousses dans le mois.",
+   "Par temps calme, il se balade entre 12 et 20.",
+   "Pendant la crise de 2008, il dépasse 80.",
+   "En mars 2020, avec le Covid, il bat son record : 82.",
+   "Mais attention : il dit si ça va bouger, pas dans quel sens.",
+   "Quand il hurle, le pire, c'est de paniquer avec lui."
+  ],
+  "config": null
  }
 ]
