@@ -3919,5 +3919,21 @@
    "Ton futur toi est une facture. Paie-la en premier."
   ],
   "config": null
+ },
+ {
+  "fichier": "negative-interest-rates.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/negative-interest-rates.mp4",
+  "texte": null,
+  "script": [
+   "Et si une banque te payait pour emprunter ?",
+   "En 2019, une banque danoise propose un crédit immobilier à moins 0,5 %.",
+   "Tu rembourses un peu moins que ce que tu as emprunté.",
+   "Comment c'est possible ? Les banques centrales avaient mis leurs taux sous zéro.",
+   "Le but : pousser tout le monde à dépenser, au lieu de garder son argent.",
+   "Le revers : certaines banques faisaient payer les gros dépôts.",
+   "En 2022, l'inflation revient, et les taux repassent au-dessus de zéro.",
+   "Pendant quelques années, l'argent a eu un prix négatif."
+  ],
+  "config": null
  }
 ]
