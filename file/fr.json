@@ -3686,5 +3686,22 @@
    "Emprunter dans une monnaie que tu ne fabriques pas, c'est jouer avec le feu."
   ],
   "config": null
+ },
+ {
+  "fichier": "russia-default-1998.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/russia-default-1998.mp4",
+  "texte": null,
+  "script": [
+   "Et si un grand pays arrêtait tout simplement de payer ses dettes ?",
+   "Dans les années 90, la Russie manque d'argent, et emprunte à des taux énormes.",
+   "Puis le prix du pétrole s'effondre, et ses revenus avec.",
+   "Les investisseurs ont peur, et les taux dépassent 100 %.",
+   "Le 17 août 1998, la Russie annonce qu'elle ne paie plus.",
+   "En quelques semaines, le rouble perd les deux tiers de sa valeur.",
+   "L'épargne des gens fond, et beaucoup de banques ferment.",
+   "Quelques années plus tard, le pétrole remonte, et l'économie repart.",
+   "Même un État peut ne pas payer."
+  ],
+  "config": null
  }
 ]
