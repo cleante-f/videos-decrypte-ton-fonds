@@ -3636,5 +3636,22 @@
    "Mets une alarme la veille de la fin."
   ],
   "config": null
+ },
+ {
+  "fichier": "phoebus-lightbulb-cartel.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/phoebus-lightbulb-cartel.mp4",
+  "texte": null,
+  "script": [
+   "Et si tes ampoules avaient été faites pour griller plus vite ?",
+   "En 1924, les plus grands fabricants se retrouvent à Genève, en secret.",
+   "À l'époque, une ampoule pouvait durer 2 000 heures, parfois plus.",
+   "Leur cartel fixe une limite : 1 000 heures, pas plus.",
+   "Ton ampoule dure trop longtemps ? Tu paies une amende.",
+   "Des ampoules plus fragiles, donc beaucoup plus de ventes.",
+   "Aujourd'hui, on appelle ça l'obsolescence programmée.",
+   "Pourtant, dans une caserne de Californie, une ampoule brille depuis 1901.",
+   "Parfois, ça ne casse pas par accident."
+  ],
+  "config": null
  }
 ]
