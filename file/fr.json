@@ -4614,5 +4614,22 @@
    "Le symbole de l'Amérique est sûrement espagnol."
   ],
   "config": null
+ },
+ {
+  "fichier": "ticker-tape.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/ticker-tape.mp4",
+  "texte": null,
+  "script": [
+   "Pourquoi jetait-on du papier par les fenêtres de Wall Street ?",
+   "En 1867, un inventeur crée une machine qui imprime les prix de la Bourse.",
+   "Elle fait tic, tic, tic. On l'appelle donc le ticker.",
+   "Le jeune Thomas Edison l'améliore, et vend sa version environ 40 000 dollars.",
+   "Pour gagner de la place, chaque entreprise a un code.",
+   "Le ruban usé s'empile dans tous les bureaux.",
+   "En 1886, pour la statue de la Liberté, les employés le jettent par la fenêtre.",
+   "Les grandes parades de New York sont nées.",
+   "Le papier a disparu. Les codes, eux, sont restés."
+  ],
+  "config": null
  }
 ]
