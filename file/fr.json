@@ -7548,5 +7548,22 @@
    "Même la première excuse était déjà un classique."
   ],
   "config": null
+ },
+ {
+  "fichier": "barcode-drawn-in-the-sand.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/barcode-drawn-in-the-sand.mp4",
+  "texte": null,
+  "script": [
+   "Et si un dessin sur une plage finissait sur tout ce que tu achètes ?",
+   "Vers 1949, Joe Woodland est assis sur une plage de Miami.",
+   "Il cherche comment lire les prix automatiquement.",
+   "Il connaît le morse. Il trace des points et des traits dans le sable.",
+   "Des traits fins, des traits épais : le code-barres est né !",
+   "Un problème : rien ne sait le lire. Il faudra des lasers.",
+   "Enfin, en 1974, on scanne un paquet de chewing-gums, dans l'Ohio. Bip !",
+   "Aujourd'hui, on en scanne des milliards chaque jour.",
+   "Avoir raison trop tôt, ça ressemble beaucoup à avoir tort."
+  ],
+  "config": null
  }
 ]
