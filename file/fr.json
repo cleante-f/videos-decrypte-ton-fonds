@@ -4343,5 +4343,21 @@
    "Choisir un bon fonds, c'est la moitié. Le garder, c'est l'autre."
   ],
   "config": null
+ },
+ {
+  "fichier": "behavior-gap.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/behavior-gap.mp4",
+  "texte": null,
+  "script": [
+   "Et si ce qui coûte le plus cher en Bourse, c'était toi ?",
+   "Un fonds affiche son résultat comme si tu avais acheté une fois, sans bouger.",
+   "Dans la vraie vie, on achète souvent quand ça monte.",
+   "Et on vend quand ça tombe, parce qu'on a peur.",
+   "La société Morningstar mesure cet écart chaque année.",
+   "En 2024 : environ un point de moins par an, sur dix ans.",
+   "Ça paraît minuscule. Mais sur trente ans, 10 000 dollars deviennent 83 000, ou seulement 61 000.",
+   "Parfois, le plus dur, c'est de ne rien faire."
+  ],
+  "config": null
  }
 ]
