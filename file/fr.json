@@ -5732,5 +5732,22 @@
    "Avant de jeter les cartons, ouvre-les."
   ],
   "config": null
+ },
+ {
+  "fichier": "musk-tweet-wrong-stock.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/fr-lot-3/musk-tweet-wrong-stock.mp4",
+  "texte": null,
+  "script": [
+   "Et si deux mots faisaient exploser la mauvaise entreprise en bourse ?",
+   "En janvier 2021, Elon Musk écrit : utilisez Signal.",
+   "Il parle d'une messagerie. Elle appartient à une fondation, et n'est pas en bourse.",
+   "Mais des investisseurs se jettent sur une société nommée Signal Advance.",
+   "C'est une minuscule entreprise du Texas, qui fabrique du matériel médical.",
+   "En quelques jours, l'action passe de soixante centimes à plus de soixante-dix dollars.",
+   "Plus de cent fois son prix, pour la mauvaise entreprise !",
+   "Et puis, bien sûr, l'action finit par retomber.",
+   "Lis bien le nom avant de cliquer."
+  ],
+  "config": null
  }
 ]
