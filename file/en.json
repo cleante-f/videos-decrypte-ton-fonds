@@ -6638,5 +6638,22 @@
    "A resource runs out. Debts stay."
   ],
   "config": null
+ },
+ {
+  "fichier": "label-that-rejected-the-beatles.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/lot-3/label-that-rejected-the-beatles.mp4",
+  "texte": null,
+  "script": [
+   "What if your job was to say no to the Beatles?",
+   "On January first, 1962, four unknown musicians audition in London.",
+   "They play fifteen songs in about an hour.",
+   "A month later, the Decca label turns them down.",
+   "Legend says a boss declared guitar groups finished. He always denied it.",
+   "Decca picks another band, partly because it lives closer to London.",
+   "The Beatles sign elsewhere, and become the biggest band in the world.",
+   "The Decca boss learned fast: he later signed the Rolling Stones.",
+   "Missing one chance hurts. Missing the next one is a choice."
+  ],
+  "config": null
  }
 ]
