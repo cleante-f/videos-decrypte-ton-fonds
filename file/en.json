@@ -6298,5 +6298,22 @@
    "Oil runs out one day. A fund doesn't have to."
   ],
   "config": null
+ },
+ {
+  "fichier": "mars-orbiter-wrong-units.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/lot-3/mars-orbiter-wrong-units.mp4",
+  "texte": null,
+  "script": [
+   "What if a unit mix-up cost you one hundred and twenty five million dollars?",
+   "In December 1998, NASA launches a spacecraft to study the weather on Mars.",
+   "It travels for more than nine months.",
+   "Back on Earth, one team's software uses American units.",
+   "The other team thinks everything is metric.",
+   "The numbers are off by a factor of more than four, and nobody converts them.",
+   "So the spacecraft arrives much too close to the planet.",
+   "On September 23, 1999, it goes silent. Forever.",
+   "Always ask: a hundred and twenty five what?"
+  ],
+  "config": null
  }
 ]
