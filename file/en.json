@@ -9272,5 +9272,22 @@
    "When everything falls apart, we like to put pieces back together."
   ],
   "config": null
+ },
+ {
+  "fichier": "gps-started-with-a-beep.mp4",
+  "url": "https://github.com/cleante-f/videos-decrypte-ton-fonds/releases/download/lot-3/gps-started-with-a-beep.mp4",
+  "texte": null,
+  "script": [
+   "What if your GPS was born from a Russian beep?",
+   "October 1957. The Soviet Union launches Sputnik, the first satellite.",
+   "It only does one thing: beep, beep, beep.",
+   "In America, two young scientists listen to it, out of curiosity.",
+   "The sound shifts as it flies by, like an ambulance. So they can work out where it is!",
+   "Then their boss asks: can you do the opposite?",
+   "If we know where the satellite is, we can find a submarine!",
+   "That system works by 1964. Years later, GPS takes over, and ends up in your pocket.",
+   "Be curious. Even about a beep."
+  ],
+  "config": null
  }
 ]
